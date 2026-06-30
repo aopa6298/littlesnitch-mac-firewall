@@ -1,0 +1,1 @@
+# littlesnitch-mac-firewall
